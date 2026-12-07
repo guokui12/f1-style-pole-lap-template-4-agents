@@ -1,0 +1,30 @@
+{
+  "source_video": "inputs/onboard.mp4",
+  "cover_image": "inputs/titlecard.png",
+  "music": null,
+  "output": "exports/your-flying-lap.mp4",
+  "hud": {
+    "driver": "Demo Driver",
+    "kart": "27",
+    "lap": "03",
+    "venue": "DEMO CIRCUIT",
+    "location": "SIM TRACK",
+    "font_regular": "Chakra Petch",
+    "font_bold": "Chakra Petch"
+  },
+  "timing": {
+    "lap_start": 10.0,
+    "s1_end": 22.5,
+    "s2_end": 35.0,
+    "lap_end": 47.5
+  },
+  "edit": {
+    "intro_seconds": 2.2,
+    "lead_in_seconds": 1.8,
+    "post_roll_seconds": 3.0,
+    "music_start_seconds": 0.0,
+    "music_delay_seconds": 0.55,
+    "music_gain_db": -9.0,
+    "engine_gain_db": -11.0
+  }
+}

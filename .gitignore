@@ -1,0 +1,10 @@
+/config.json
+/inputs/*
+!/inputs/放入自己的素材.md
+/exports/
+/private/
+/your-flying-lap.*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
