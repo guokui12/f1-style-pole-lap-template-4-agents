@@ -1,0 +1,31 @@
+{
+  "source_video": "reference/guokui-onboard-source.mp4",
+  "cover_image": "assets/guokui_titlecard.png",
+  "music": "assets/Lunak - Got It 3.mp3",
+  "hud_ass": "reference/guokui_reproduction_hud.ass",
+  "output": "exports/guokui-reproduction.mp4",
+  "hud": {
+    "driver": "GuoKui",
+    "kart": "01",
+    "lap": "09",
+    "venue": "OSKART",
+    "location": "XINTIANDI / HANGZHOU",
+    "font_regular": "Chakra Petch",
+    "font_bold": "Chakra Petch"
+  },
+  "timing": {
+    "lap_start": 1.86,
+    "s1_end": 15.24,
+    "s2_end": 29.16,
+    "lap_end": 39.64
+  },
+  "edit": {
+    "intro_seconds": 2.24,
+    "lead_in_seconds": 1.86,
+    "post_roll_seconds": 3.30,
+    "music_start_seconds": 0.0,
+    "music_delay_seconds": 0.92,
+    "music_gain_db": -9.5,
+    "engine_gain_db": -11.0
+  }
+}

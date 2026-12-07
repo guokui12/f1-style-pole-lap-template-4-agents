@@ -166,6 +166,8 @@ def render(config_path, ffmpeg_arg):
     if music and music_len <= .2:
         raise ValueError("Music delay leaves no audible music in the export.")
     body = make_hud(ident, (lead, length, boundaries, drive))
+    if config.get("hud_ass"):
+        body = (config_path.parent / config["hud_ass"]).read_text(encoding="utf-8-sig")
     image = (
         "scale=1920:1080:force_original_aspect_ratio=decrease:force_divisible_by=2:"
         "out_color_matrix=bt709:out_range=tv,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,"

@@ -2,7 +2,23 @@
 
 **An agent-ready video editing template for F1-style pole laps using karting onboard footage.** Cut from a driver title card to a full flying lap, with a live lap clock, three sector splits, and a finish result. Render 1080p at 50 fps with a separate ASS overlay for further editing.
 
-This is an independent, unofficial project. The bundled demo uses an original simulated track, graphics, and a synthesized soundtrack.
+This is an independent, unofficial project.
+
+## 复刻 GuoKui 的飞行圈
+
+[观看完整车载成片 · 62.3 MB](reference/guokui-fastest-recorded-lap.mp4)
+
+样片来自杭州奥赛新天地店，01 号车，录像估算圈速约 **37.8 秒**。原复用包中的 **37.656 秒**是另一圈的场馆记录。
+
+克隆本仓库后，确保可以运行 Python 3 和带 `libass`、`libx264` 的 FFmpeg，然后在仓库目录运行：
+
+```sh
+python render.py reproduce.json
+```
+
+片源、片头、配乐和三段计时图层均已随仓库提供。生成文件为 `exports/guokui-reproduction.mp4` 和同名 ASS。复刻版使用随包的 Chakra Petch 字体，并沿用原成片的计时图层与音乐起点。更多素材和时间点见[原复用包使用教程](复用包使用教程.md)。
+
+包内保留原示例音乐、片头及标识。使用自己的素材制作或发布时，可按下方步骤替换。
 
 [Watch the 22-second demo](reference/demo-preview.mp4)
 
@@ -32,7 +48,3 @@ This writes `exports/demo.mp4` and `exports/demo.ass`. Use `python3` if that is 
 ## Repository topics
 
 `f1-style` · `pole-lap` · `flying-lap` · `video-editing` · `ai-agents` · `codex` · `karting` · `onboard-video` · `sector-timing` · `ffmpeg`
-
-## License
-
-The code, docs, and original demo assets are available under the [MIT License](LICENSE). The bundled Chakra Petch fonts retain their [SIL Open Font License 1.1](fonts/OFL.txt).
