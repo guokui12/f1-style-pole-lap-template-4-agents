@@ -6,6 +6,8 @@ This is an independent, unofficial project.
 
 ## 复刻 GuoKui 的飞行圈
 
+![GuoKui 的飞行圈预览，包含车手片头、车载视角和 S1 分段计时](reference/guokui-preview.gif)
+
 [观看完整车载成片 · 62.3 MB](reference/guokui-fastest-recorded-lap.mp4)
 
 样片来自杭州奥赛新天地店，01 号车，录像估算圈速约 **37.8 秒**。原复用包中的 **37.656 秒**是另一圈的场馆记录。
